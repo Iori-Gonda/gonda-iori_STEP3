@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <heaad>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="test.css">
+        <title>step3test</title>
+    </heaad>
+
+    <body>
+    <header>
+        <h2>世界一甘いお店</h2>
+    </header>
+    <div class="container">
+    <aside>    
+        <nav><ul>
+            <li><a href="https://www.instagram.com/gifff_fuk?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">トップ</a></li>
+            <li><a href="https://www.instagram.com/kissa_koyuki?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">新着情報</a></li>
+            <li><a href="https://www.instagram.com/uptou.coffee?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">おすすめのスイーツ</a></li>
+            <li><a href="https://www.instagram.com/astro.nasa_info?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">お問い合わせ</a></li>
+        </ul></nav>
+    </aside>    
+
+    <main>
+        <form method="post" action="notfound.php">
+            <div class="table">
+            <table border="4">
+            <tr>
+                <th>お名前</th>
+                <td>
+                    <label><input type="text" name="name" height="40px"></label>
+                </td>
+            </tr>
+            <tr>
+                <th>お近くのお店</th>
+                <td>
+                    <label><select name="area">
+                    <option value="北海道。東北">北海道・東北</option>
+                    <option value="関東">関東</option>
+                    <option value="中部">中部</option>
+                    <option value="関西">関西</option>
+                    <option value="中国・四国">中国・四国</option>
+                    <option value="九州・四国">九州・沖縄</option>
+                    </select></label>
+                </td>
+            </tr>
+            <tr>
+                <th>電話番号</th>
+                <td>
+                    <label><input type="tel" name="tel" height="40px"></label>
+                </td>
+            </tr>
+            <tr>
+                <th>メールアドレス</th>
+                <td>
+                    <label><input type="email" name="email" height="40px"></label>
+                </td>
+            </tr>
+            <tr>
+                <th>お問い合わせ種別</th>
+                <td>
+                <label><input type="radio" name="plan" value="商品">商品について</label>
+                <label><input type="radio" name="plan" value="従業員">従業員について</label>
+                </td>
+            </tr>
+            <tr>
+                <th>お問い合わせ内容</th>
+                <td><label><textarea name="enquiry" cols="30" rows="5" placeholder="詳細を入力してください"></textarea></td></label>
+            </tr>
+            </table>
+            </div>
+
+            <!--送信ボタン-->
+            <div class="button">
+            <button type="submit">送信</button>
+            </div>
+        </form>
+    </main>
+    </div>
+    <footer>
+    </footer>
+    </body>
+</html>

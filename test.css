@@ -1,0 +1,43 @@
+header{
+    width: 650px;
+    height: 70px;
+    background-color:#ffaaf4;
+    text-align: center;
+    display: flex;
+    justify-content: center; /* 横方向の中央 */
+    align-items: center;     /* 縦方向の中央 */
+}
+
+.container{
+    display: flex;
+}
+
+aside{
+    width: 200px;
+    height: 300px;
+    background-color: #a2d7f7;
+    display: flex;
+    justify-content: left; /* 横方向 */
+    align-items: top;   /* 縦方向 */
+    padding: 20;
+}
+
+main{
+    width: 450px;
+    background-color: #ffe5e2;
+    padding: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    width: 650px;
+    height: 50px;
+    background-color: #a9a9a9;
+}
+
+.button{
+    display: flex;
+    justify-content: right;
+}
